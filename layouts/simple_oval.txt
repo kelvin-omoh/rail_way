@@ -1,0 +1,10 @@
+# Simple Oval Railway Layout
+# A basic oval track with no crossings
+
+DIMENSION 15 10
+
+# Oval path
+PATH 3,2 4,2 5,2 6,2 7,2 8,2 9,2 10,2 11,2 11,3 11,4 11,5 11,6 11,7 10,7 9,7 8,7 7,7 6,7 5,7 4,7 3,7 3,6 3,5 3,4 3,3
+
+# Starting position
+START 3,2 EAST
