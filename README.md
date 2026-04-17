@@ -81,14 +81,9 @@ proj1/
 ## How to Run
 
 **Option 1 — Double-click:**
-1. Open `C:\Users\Kelvin\Documents\proj1\`
+1. Open `\proj1\`
 2. Double-click `run.bat`
 
-**Option 2 — Terminal:**
-```
-cd C:\Users\Kelvin\Documents\proj1
-"C:\Users\Kelvin\.antigravity\extensions\redhat.java-1.53.0-win32-x64\jre\21.0.10-win32-x86_64\bin\java.exe" -cp "bin;OOPrailwaySim.jar" RailwaySim
-```
 
 ---
 
